@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work With Me — Manual</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0B0B0F;color:#e0e0e0;font-family:'Poppins',sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.c{max-width:600px;width:100%;padding:40px 20px;text-align:center;opacity:1;transition:opacity .28s}
+.c.fade{opacity:0}
+.ml{font-size:10px;font-weight:600;letter-spacing:5px;color:rgba(255,255,255,.22);margin-bottom:20px}
+h1{font-size:44px;font-weight:800;line-height:1.1;margin-bottom:6px;background:linear-gradient(135deg,#D97706,#C026D3,#4F46E5,#E84230,#0891B2,#2D8C56,#2D2B55,#C2956B);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:24px;font-weight:600;line-height:1.3;margin-bottom:28px}
+.st{font-size:12px;font-weight:600;letter-spacing:4px;color:rgba(255,255,255,.25);margin-bottom:28px}
+.ds{font-size:15px;font-weight:300;color:rgba(255,255,255,.5);line-height:1.8;margin-bottom:10px}
+.sd{font-size:13px;font-weight:400;color:rgba(255,255,255,.28);line-height:1.7;font-style:italic;margin-bottom:38px}
+.bp{padding:15px 46px;font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:3px;border:2px solid rgba(255,255,255,.18);border-radius:60px;background:0 0;color:#fff;cursor:pointer;transition:all .3s}
+.bp:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.35)}
+.bs{padding:13px 32px;font-family:'Poppins',sans-serif;font-size:11px;font-weight:600;letter-spacing:2px;border:2px solid rgba(255,255,255,.08);border-radius:60px;background:0 0;color:rgba(255,255,255,.35);cursor:pointer;transition:all .3s}
+.bs:hover{color:#fff}
+.prog{display:flex;gap:4px;margin-bottom:28px}
+.prog div{flex:1;height:4px;border-radius:2px;background:rgba(255,255,255,.05);transition:all .4s}
+.sl{font-size:10px;font-weight:600;letter-spacing:3px;color:rgba(255,255,255,.25);margin-bottom:6px;text-align:left}
+.opts{display:flex;flex-direction:column;gap:10px}
+.oc{display:flex;align-items:center;gap:14px;padding:15px 18px;border:2px solid rgba(255,255,255,.06);border-radius:14px;background:0 0;cursor:pointer;transition:all .25s;width:100%;text-align:left;position:relative;overflow:hidden}
+.oc:hover{background:rgba(255,255,255,.02)}
+.oc.sel{transform:scale(1.015)}
+.oc .ab{position:absolute;top:0;left:0;width:4px;height:100%;opacity:0;transition:opacity .25s}
+.oc.sel .ab{opacity:1}
+.oe{font-size:26px;line-height:1;flex-shrink:0}
+.ob{flex:1}
+.ot{font-size:14px;font-weight:600;color:#e0e0e0;margin-bottom:2px}
+.os{font-size:12px;font-weight:300;color:rgba(255,255,255,.4);line-height:1.4}
+.ck{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#000;font-weight:800;flex-shrink:0;opacity:0;transition:opacity .25s}
+.oc.sel .ck{opacity:1}
+.bb{margin-top:18px;padding:9px 18px;background:0 0;border:1px solid rgba(255,255,255,.08);border-radius:8px;color:rgba(255,255,255,.3);cursor:pointer;font-family:'Poppins',sans-serif;font-size:10px;font-weight:500;letter-spacing:1px;display:inline-block}
+.bb:hover{color:rgba(255,255,255,.6)}
+.ni{width:100%;max-width:320px;padding:14px 22px;font-size:18px;font-family:'Poppins',sans-serif;font-weight:500;text-align:center;background:rgba(255,255,255,.03);border:2px solid rgba(255,255,255,.1);border-radius:12px;color:#fff;outline:0;margin-bottom:26px}
+.ni:focus{border-color:rgba(255,255,255,.22)}
+.ni::placeholder{color:rgba(255,255,255,.2)}
+.mh{font-size:11px;font-weight:500;color:rgba(255,255,255,.35);margin-bottom:16px;text-align:left;padding:8px 14px;border:1px solid rgba(255,255,255,.08);border-radius:8px;background:rgba(255,255,255,.02)}
+.mh strong{color:rgba(255,255,255,.6)}
+.nb{margin-top:20px;padding:12px 36px;font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;border:2px solid rgba(255,255,255,.15);border-radius:60px;background:0 0;color:rgba(255,255,255,.4);cursor:pointer;transition:all .3s}
+.nb.rdy{border-color:rgba(255,255,255,.35);color:#fff}
+.nb.rdy:hover{background:rgba(255,255,255,.06)}
+.di{margin-top:44px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.di div{text-align:center;opacity:.25}
+.di div span{display:block;font-size:13px;margin-bottom:3px}
+.di div small{font-size:6px;font-weight:600;letter-spacing:2px}
+canvas{display:none}
+
+/* ======= INTERACTIVE HONEYCOMB ======= */
+.stamp-title{font-size:10px;font-weight:600;letter-spacing:5px;color:rgba(255,255,255,.22);margin-bottom:4px}
+.stamp-name{font-size:28px;font-weight:800;color:#fff;margin-bottom:4px}
+.stamp-sub{font-size:9px;font-weight:600;letter-spacing:4px;color:rgba(255,255,255,.14);margin-bottom:22px}
+.stamp-circle{position:relative;width:480px;height:480px;margin:0 auto 16px;border-radius:50%}
+.stamp-ring{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+.hive{position:absolute;width:420px;height:420px;top:50%;left:50%;transform:translate(-50%,-50%)}
+.hex-wrap{position:absolute;perspective:600px;cursor:pointer}
+.hex-inner{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.hex-wrap.flipped .hex-inner{transform:rotateY(180deg)}
+.hex-face{position:absolute;top:0;left:0;width:100%;height:100%;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);text-align:center;padding:10px 8px}
+.hex-front{z-index:2}
+.hex-back{transform:rotateY(180deg);background:#1a1a24}
+.hex-front .hf-icon{font-size:14px;margin-bottom:2px}
+.hex-front .hf-dim{font-size:6.5px;font-weight:700;letter-spacing:1.5px;color:rgba(255,255,255,.65);margin-bottom:2px}
+.hex-front .hf-val{font-size:11px;font-weight:700;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.5);line-height:1.2}
+.hex-back .hb-icon{font-size:12px;margin-bottom:1px;opacity:.5}
+.hex-back .hb-dim{font-size:6px;font-weight:700;letter-spacing:1.5px;color:rgba(255,255,255,.4);margin-bottom:3px}
+.hex-back .hb-sub{font-size:9px;font-weight:400;color:rgba(255,255,255,.65);line-height:1.35;padding:0 4px}
+.hex-back .hb-desc{font-size:8px;font-weight:300;font-style:italic;color:rgba(255,255,255,.35);margin-top:3px;padding:0 4px}
+.flip-hint{font-size:10px;font-weight:400;color:rgba(255,255,255,.2);font-style:italic;margin-bottom:16px}
+.acts{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="c" id="app"></div>
+<canvas id="dlCanvas" style="display:none"></canvas>
+<script>
+const DIMS=[
+{id:"comms",full:"Reach Me",q:"How do you prefer people to reach you?",icon:"\u2709",multi:false,
+opts:[
+{v:"write",label:"Write To Me",sub:"Email, Slack, async messages",emoji:"\ud83d\udcac",color:"#1E3A5F",cn:"Midnight",desc:"Write it down, I\u2019ll get back to you"},
+{v:"call",label:"Call Me",sub:"Voice, phone, quick video",emoji:"\ud83d\udcde",color:"#D97706",cn:"Amber",desc:"Just call me, it\u2019s faster"},
+{v:"meet",label:"Meet Me",sub:"In person, scheduled face-to-face",emoji:"\ud83e\udd1d",color:"#EF6461",cn:"Coral",desc:"Let\u2019s sit down together"}
+]},
+{id:"drive",full:"What Drives Me",q:"What drives you? Pick your top two.",icon:"\u2666",multi:true,maxPick:2,
+opts:[
+{v:"money",label:"Money & Reward",sub:"Pay me well \u2014 that\u2019s how I keep score",emoji:"\ud83d\udcb0",color:"#2D8C56",cn:"Emerald",desc:"Show me the numbers"},
+{v:"recognition",label:"Recognition",sub:"Acknowledge my work, let me be seen",emoji:"\ud83c\udfc6",color:"#D4A017",cn:"Gold",desc:"See what I did and say it"},
+{v:"advancement",label:"Titles & Scope",sub:"Bigger role, more responsibility, lead more",emoji:"\ud83d\udc54",color:"#7C3AED",cn:"Purple",desc:"I want to run things"},
+{v:"mastery",label:"Mastery & Learning",sub:"Go deep, become world-class at my thing",emoji:"\ud83e\udde0",color:"#0891B2",cn:"Cyan",desc:"I want to be the best at this"},
+{v:"freedom",label:"Autonomy & Balance",sub:"Space to do it my way, sustainable pace",emoji:"\ud83e\udd85",color:"#4F46E5",cn:"Indigo",desc:"Trust me and don\u2019t burn me out"},
+{v:"purpose",label:"Impact & Purpose",sub:"Work on what truly matters, change things",emoji:"\ud83c\udf0d",color:"#C026D3",cn:"Magenta",desc:"I need to know it mattered"}
+]},
+{id:"challenge",full:"Challenge Me",q:"How should people push back or give you feedback?",icon:"\u25cf",multi:false,
+opts:[
+{v:"blunt",label:"Be Blunt",sub:"Say it straight, I respect directness",emoji:"\ud83e\udea8",color:"#3A3A3A",cn:"Charcoal",desc:"Respect me enough to be blunt"},
+{v:"kind",label:"Be Kind First",sub:"Lead with care, I\u2019ll hear it better that way",emoji:"\ud83d\udc9a",color:"#6B2D6B",cn:"Plum",desc:"Behind closed doors, gently"},
+{v:"convince",label:"Convince Me",sub:"Bring logic and evidence, not just opinions",emoji:"\ud83e\udde9",color:"#0E7C7B",cn:"Teal",desc:"Show me why I\u2019m wrong"}
+]},
+{id:"northstar",full:"My North Star",q:"When push comes to shove, who do you serve?",icon:"\u2605",multi:false,
+opts:[
+{v:"client",label:"The Client",sub:"Their outcome is everything",emoji:"\ud83c\udfaf",color:"#E84230",cn:"Vermillion",desc:"If the client wins, we all win"},
+{v:"system",label:"The Process",sub:"Good systems create good outcomes",emoji:"\u2699\ufe0f",color:"#64748B",cn:"Slate",desc:"Trust the system, not the chaos"},
+{v:"craft",label:"My Craft",sub:"I hold myself to a standard",emoji:"\u2728",color:"#B87333",cn:"Copper",desc:"My work speaks for itself"}
+]},
+{id:"focus",full:"My Focus",q:"How do you do your best work?",icon:"\u25c9",multi:false,
+opts:[
+{v:"deep",label:"Deep & Solo",sub:"Long uninterrupted blocks, one thing at a time, alone",emoji:"\ud83d\udd2d",color:"#2D2B55",cn:"Obsidian",desc:"Don\u2019t break my flow"},
+{v:"team",label:"Team Energy",sub:"I feed off others, let\u2019s work side by side",emoji:"\ud83e\udd1d",color:"#D4577A",cn:"Rose",desc:"Together we\u2019re better"},
+{v:"plates",label:"Many Plates",sub:"I juggle contexts and thrive in the spinning",emoji:"\ud83c\udfaa",color:"#6B8F71",cn:"Sage",desc:"Keep it coming, I\u2019ll handle it"}
+]},
+{id:"brief",full:"Brief Me",q:"How much context do you need to get going?",icon:"\u25a4",multi:false,
+opts:[
+{v:"bigpic",label:"Big Picture",sub:"Give me the headline, I\u2019ll figure out the rest",emoji:"\ud83d\uddbc\ufe0f",color:"#C2956B",cn:"Sand",desc:"Don\u2019t over-explain"},
+{v:"detail",label:"Full Detail",sub:"I need all the context, don\u2019t skip anything",emoji:"\ud83d\udcd1",color:"#4A6FA5",cn:"Denim",desc:"The more I know, the better I do"},
+{v:"task",label:"Just The Task",sub:"Tell me what to do and by when, that\u2019s enough",emoji:"\u2705",color:"#8C8F94",cn:"Pewter",desc:"Clear scope, clear deadline"}
+]},
+{id:"avail",full:"My Availability",q:"When and how are you reachable?",icon:"\u25d1",multi:false,
+opts:[
+{v:"strict",label:"Strict Hours",sub:"I\u2019m on during work hours, off means off",emoji:"\ud83d\udd52",color:"#A65D3F",cn:"Brick",desc:"Respect the boundary"},
+{v:"always",label:"Always On",sub:"Ping me anytime, I\u2019ll respond when I see it",emoji:"\ud83d\udfe2",color:"#5B8C3E",cn:"Lime",desc:"I\u2019m around"},
+{v:"async",label:"Async, Anytime",sub:"I work odd hours but always deliver, don\u2019t clock-watch me",emoji:"\ud83c\udf19",color:"#8B7FBF",cn:"Lavender",desc:"Judge my output, not my hours"}
+]},
+{id:"pressure",full:"Under Pressure",q:"When things get intense, what should people know?",icon:"\u2691",multi:false,
+opts:[
+{v:"quiet",label:"I Go Quiet",sub:"I withdraw to think \u2014 silence isn\u2019t anger, it\u2019s processing",emoji:"\ud83e\uddd8",color:"#6D9AB5",cn:"Frost",desc:"Give me space, I\u2019ll come back stronger"},
+{v:"intense",label:"I Get Intense",sub:"I speed up, get focused, may seem sharp \u2014 it\u2019s not personal",emoji:"\ud83d\udd25",color:"#C05535",cn:"Ember",desc:"I\u2019m in the zone, not angry"},
+{v:"support",label:"I Need Support",sub:"Check in on me, I do better when I\u2019m not alone in it",emoji:"\ud83e\udec2",color:"#D4937A",cn:"Peach",desc:"A quick \u2018how are you\u2019 goes far"}
+]}
+];
+
+function hexToRGB(h){return{r:parseInt(h.slice(1,3),16),g:parseInt(h.slice(3,5),16),b:parseInt(h.slice(5,7),16)}}
+function lighten(h,a){const c=hexToRGB(h);return`rgb(${Math.min(255,c.r+a)},${Math.min(255,c.g+a)},${Math.min(255,c.b+a)})`}
+function darken(h,a){const c=hexToRGB(h);return`rgb(${Math.max(0,c.r-a)},${Math.max(0,c.g-a)},${Math.max(0,c.b-a)})`}
+
+function getHexData(ans){
+  return DIMS.map(d=>{
+    if(d.multi){
+      const p=ans[d.id]||[];
+      const o1=d.opts.find(x=>x.v===p[0]),o2=d.opts.find(x=>x.v===p[1]);
+      return{icon:d.icon,full:d.full,multi:true,c1:o1?o1.color:"#444",c2:o2?o2.color:"#444",l1:o1?o1.label:"?",l2:o2?o2.label:"?",s1:o1?o1.sub:"",s2:o2?o2.sub:"",d1:o1?o1.desc:"",d2:o2?o2.desc:"",cn1:o1?o1.cn:"?",cn2:o2?o2.cn:"?"};
+    }
+    const o=d.opts.find(x=>x.v===ans[d.id]);
+    return{icon:d.icon,full:d.full,multi:false,color:o?o.color:"#444",label:o?o.label:"?",sub:o?o.sub:"",desc:o?o.desc:"",cn:o?o.cn:"?"};
+  });
+}
+
+// Build interactive hex tiles for result
+function buildHive(ans,name){
+  const data=getHexData(ans);
+  const dd=data[1]; // drive
+  const ring=[data[0],data[2],data[3],data[4],data[5],data[6],data[7]];
+  const cSize=136, oSize=116;
+  const hiveW=420,hiveH=420;
+  const cx=hiveW/2,cy=hiveH/2;
+  const ringDist=130;
+
+  let html=`<div class="hive">`;
+
+  // Center: Drive (split gradient via CSS)
+  const cLeft=cx-cSize/2, cTop=cy-cSize/2;
+  html+=`<div class="hex-wrap" style="left:${cLeft}px;top:${cTop}px;width:${cSize}px;height:${cSize}px" onclick="this.classList.toggle('flipped')">
+    <div class="hex-inner">
+      <div class="hex-face hex-front" style="background:linear-gradient(90deg,${dd.c1},${dd.c2})">
+        <div class="hf-icon" style="font-size:16px">${dd.icon}</div>
+        <div class="hf-dim">WHAT DRIVES ME</div>
+        <div class="hf-val" style="font-size:12px">${dd.l1} +<br>${dd.l2}</div>
+      </div>
+      <div class="hex-face hex-back" style="border:2px solid ${dd.c1};clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%)">
+        <div class="hb-icon">${dd.icon}</div>
+        <div class="hb-dim">WHAT DRIVES ME</div>
+        <div class="hb-sub">${dd.s1}</div>
+        <div class="hb-sub" style="margin-top:3px">${dd.s2}</div>
+      </div>
+    </div>
+  </div>`;
+
+  // Ring hexes
+  ring.forEach((d,i)=>{
+    const angle=-Math.PI/2+i*(2*Math.PI/7);
+    const hx=cx+ringDist*Math.cos(angle)-oSize/2;
+    const hy=cy+ringDist*Math.sin(angle)-oSize/2;
+    html+=`<div class="hex-wrap" style="left:${hx}px;top:${hy}px;width:${oSize}px;height:${oSize}px" onclick="this.classList.toggle('flipped')">
+      <div class="hex-inner">
+        <div class="hex-face hex-front" style="background:radial-gradient(circle at 50% 35%,${lighten(d.color,20)},${d.color} 55%,${darken(d.color,25)})">
+          <div class="hf-icon">${d.icon}</div>
+          <div class="hf-dim">${d.full.toUpperCase()}</div>
+          <div class="hf-val">${d.label}</div>
+        </div>
+        <div class="hex-face hex-back" style="border:2px solid ${d.color};clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%)">
+          <div class="hb-icon">${d.icon}</div>
+          <div class="hb-dim">${d.full.toUpperCase()}</div>
+          <div class="hb-sub">${d.sub}</div>
+          <div class="hb-desc">"${d.desc}"</div>
+        </div>
+      </div>
+    </div>`;
+  });
+
+  html+=`</div>`;
+  return html;
+}
+
+// ====== CANVAS STAMP for download ======
+function hexPath(ctx,cx,cy,r){
+  ctx.beginPath();
+  for(let i=0;i<6;i++){const a=-Math.PI/6+i*Math.PI/3;ctx.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a))}
+  ctx.closePath();
+}
+function curvedText(ctx,text,cx,cy,r,startA,endA,flip){
+  const chars=text.split("");const total=endA-startA;const step=total/(chars.length-1||1);
+  chars.forEach((ch,i)=>{const a=startA+i*step;const x=cx+r*Math.cos(a),y=cy+r*Math.sin(a);
+    ctx.save();ctx.translate(x,y);ctx.rotate(flip?a-Math.PI/2:a+Math.PI/2);
+    ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText(ch,0,0);ctx.restore()});
+}
+
+function drawStampCanvas(cv,ans,name){
+  const ctx=cv.getContext("2d");
+  const S=660;cv.width=S;cv.height=S;
+  const cx=S/2,cy=S/2;
+  const data=getHexData(ans);
+
+  ctx.fillStyle="#0B0B0F";ctx.fillRect(0,0,S,S);
+  ctx.beginPath();ctx.arc(cx,cy,S/2-8,0,Math.PI*2);
+  ctx.strokeStyle="rgba(255,255,255,.12)";ctx.lineWidth=2.5;ctx.stroke();
+  ctx.beginPath();ctx.arc(cx,cy,S/2-14,0,Math.PI*2);
+  ctx.strokeStyle="rgba(255,255,255,.05)";ctx.lineWidth=1.5;ctx.stroke();
+
+  const dn=(name||"YOUR NAME").toUpperCase();
+  const nfs=dn.length>14?14:dn.length>10?17:20;
+  ctx.fillStyle="#fff";ctx.font="700 "+nfs+"px 'Poppins',sans-serif";
+  const ns=Math.min(0.22+dn.length*0.016,0.4);
+  curvedText(ctx,dn,cx,cy,S/2-34,Math.PI*(1.5-ns),Math.PI*(1.5+ns));
+  ctx.fillStyle="rgba(255,255,255,.14)";ctx.font="700 10px 'Poppins',sans-serif";
+  curvedText(ctx,"W O R K   W I T H   M E",cx,cy,S/2-32,Math.PI*0.78,Math.PI*0.22,true);
+
+  const hR=62,cR=72,ringDist=cR+hR+8;
+  const dd=data[1];
+  const ringData=[data[0],data[2],data[3],data[4],data[5],data[6],data[7]];
+  const cX=cx,cY=cy+6;
+
+  // Center Drive
+  ctx.save();ctx.beginPath();ctx.rect(0,0,cX,S);ctx.clip();
+  hexPath(ctx,cX,cY,cR);
+  const g1=ctx.createRadialGradient(cX-12,cY,0,cX,cY,cR);
+  g1.addColorStop(0,lighten(dd.c1,15));g1.addColorStop(0.7,dd.c1);g1.addColorStop(1,darken(dd.c1,25));
+  ctx.fillStyle=g1;ctx.fill();ctx.restore();
+  ctx.save();ctx.beginPath();ctx.rect(cX,0,S,S);ctx.clip();
+  hexPath(ctx,cX,cY,cR);
+  const g2=ctx.createRadialGradient(cX+12,cY,0,cX,cY,cR);
+  g2.addColorStop(0,lighten(dd.c2,15));g2.addColorStop(0.7,dd.c2);g2.addColorStop(1,darken(dd.c2,25));
+  ctx.fillStyle=g2;ctx.fill();ctx.restore();
+  hexPath(ctx,cX,cY,cR);ctx.save();ctx.clip();
+  ctx.beginPath();ctx.moveTo(cX,cY-cR);ctx.lineTo(cX,cY+cR);
+  ctx.strokeStyle="rgba(0,0,0,.18)";ctx.lineWidth=1.5;ctx.stroke();ctx.restore();
+  hexPath(ctx,cX,cY,cR);ctx.strokeStyle="rgba(255,255,255,.08)";ctx.lineWidth=1;ctx.stroke();
+
+  ctx.textAlign="center";ctx.textBaseline="middle";
+  ctx.shadowColor="rgba(0,0,0,.55)";ctx.shadowBlur=5;
+  ctx.fillStyle="#fff";ctx.font="16px serif";ctx.fillText(dd.icon,cX,cY-30);
+  ctx.fillStyle="rgba(255,255,255,.7)";ctx.font="700 8px 'Poppins',sans-serif";ctx.fillText("WHAT DRIVES ME",cX,cY-16);
+  ctx.fillStyle="#fff";ctx.font="700 13px 'Poppins',sans-serif";
+  ctx.fillText(dd.l1+" +",cX,cY+4);ctx.fillText(dd.l2,cX,cY+22);
+  ctx.shadowColor="transparent";ctx.shadowBlur=0;
+
+  // Ring
+  ringData.forEach((d,i)=>{
+    const angle=-Math.PI/2+i*(2*Math.PI/7);
+    const hx=cX+ringDist*Math.cos(angle),hy=cY+ringDist*Math.sin(angle);
+    hexPath(ctx,hx,hy,hR);
+    const g=ctx.createRadialGradient(hx,hy-6,0,hx,hy,hR);
+    g.addColorStop(0,lighten(d.color,15));g.addColorStop(0.6,d.color);g.addColorStop(1,darken(d.color,30));
+    ctx.fillStyle=g;ctx.fill();
+    hexPath(ctx,hx,hy,hR);ctx.strokeStyle="rgba(255,255,255,.08)";ctx.lineWidth=1;ctx.stroke();
+    ctx.textAlign="center";ctx.textBaseline="middle";
+    ctx.shadowColor="rgba(0,0,0,.55)";ctx.shadowBlur=5;
+    ctx.fillStyle="#fff";ctx.font="14px serif";ctx.fillText(d.icon,hx,hy-18);
+    ctx.fillStyle="rgba(255,255,255,.7)";ctx.font="700 6.5px 'Poppins',sans-serif";ctx.fillText(d.full.toUpperCase(),hx,hy-6);
+    ctx.fillStyle="#fff";ctx.font="700 11px 'Poppins',sans-serif";
+    const sl=d.label.length>14?d.label.slice(0,13)+".":d.label;
+    ctx.fillText(sl,hx,hy+9);
+    ctx.shadowColor="transparent";ctx.shadowBlur=0;
+  });
+}
+
+// ====== CANVAS DETAILED CARD for download ======
+function drawCardCanvas(cv,ans,name){
+  const ctx=cv.getContext("2d");
+  const W=660,H=620;cv.width=W;cv.height=H;
+  const data=getHexData(ans);
+
+  ctx.fillStyle="#0F0F13";ctx.fillRect(0,0,W,H);
+  const allC=[];data.forEach(d=>{allC.push(d.multi?d.c1:d.color);if(d.multi)allC.push(d.c2)});
+  const bw=W/allC.length;
+  allC.forEach((c,i)=>{ctx.fillStyle=c;ctx.fillRect(i*bw,0,bw+1,4)});
+
+  ctx.fillStyle="rgba(255,255,255,.2)";ctx.font="600 9px 'Poppins',sans-serif";
+  ctx.textAlign="left";ctx.textBaseline="top";ctx.fillText("WORK WITH ME",30,18);
+  ctx.fillStyle="#fff";ctx.font="700 24px 'Poppins',sans-serif";ctx.fillText((name||"YOUR NAME").toUpperCase(),30,36);
+  ctx.beginPath();ctx.moveTo(30,70);ctx.lineTo(W-30,70);ctx.strokeStyle="rgba(255,255,255,.06)";ctx.lineWidth=1;ctx.stroke();
+
+  const rowY=82,rowH=62;
+  data.forEach((d,i)=>{
+    const y=rowY+i*rowH;ctx.textAlign="left";ctx.textBaseline="middle";
+    if(d.multi){
+      ctx.font="16px serif";ctx.fillStyle=d.c1;ctx.fillText(d.icon,28,y+rowH/2);
+      ctx.beginPath();ctx.arc(50,y+rowH/2-3,5,0,Math.PI*2);ctx.fillStyle=d.c1;ctx.fill();
+      ctx.beginPath();ctx.arc(62,y+rowH/2-3,5,0,Math.PI*2);ctx.fillStyle=d.c2;ctx.fill();
+      ctx.fillStyle=d.c1;ctx.font="700 7px 'Poppins',sans-serif";ctx.textBaseline="top";ctx.fillText(d.full.toUpperCase(),76,y+8);
+      ctx.fillStyle="#e0e0e0";ctx.font="600 13px 'Poppins',sans-serif";ctx.fillText(d.l1+" + "+d.l2,76,y+22);
+      ctx.fillStyle="rgba(255,255,255,.2)";ctx.font="300 10px 'Poppins',sans-serif";ctx.fillText(d.s1+" \u00b7 "+d.s2,76,y+42);
+    } else {
+      ctx.font="16px serif";ctx.fillStyle=d.color;ctx.textBaseline="middle";ctx.fillText(d.icon,28,y+rowH/2);
+      ctx.beginPath();ctx.arc(52,y+rowH/2,6,0,Math.PI*2);ctx.fillStyle=d.color;ctx.fill();
+      ctx.fillStyle=d.color;ctx.font="700 7px 'Poppins',sans-serif";ctx.textBaseline="top";ctx.fillText(d.full.toUpperCase(),66,y+8);
+      ctx.fillStyle="#e0e0e0";ctx.font="600 13px 'Poppins',sans-serif";ctx.fillText(d.label,66,y+22);
+      ctx.fillStyle="rgba(255,255,255,.2)";ctx.font="300 10px 'Poppins',sans-serif";ctx.fillText(d.sub,66,y+42);
+    }
+    if(i<7){ctx.beginPath();ctx.moveTo(66,y+rowH-2);ctx.lineTo(W-30,y+rowH-2);ctx.strokeStyle="rgba(255,255,255,.035)";ctx.lineWidth=1;ctx.stroke()}
+  });
+  allC.forEach((c,i)=>{ctx.fillStyle=c;ctx.fillRect(i*bw,H-3,bw+1,3)});
+}
+
+// ====== COMBINED DOWNLOAD — stamp left, card right ======
+function dlCombined(){
+  const cv=document.getElementById("dlCanvas");
+  const ctx=cv.getContext("2d");
+  const stampW=660,cardW=660,H=660;
+  const gap=30;
+  cv.width=stampW+gap+cardW;cv.height=H;
+  ctx.fillStyle="#0B0B0F";ctx.fillRect(0,0,cv.width,cv.height);
+
+  // Draw stamp
+  const tmpS=document.createElement("canvas");
+  drawStampCanvas(tmpS,ST.ans,ST.name);
+  ctx.drawImage(tmpS,0,0);
+
+  // Draw card
+  const tmpC=document.createElement("canvas");
+  drawCardCanvas(tmpC,ST.ans,ST.name);
+  ctx.drawImage(tmpC,stampW+gap,(H-620)/2);
+
+  const u=cv.toDataURL("image/png");
+  const a=document.createElement("a");
+  a.download="workwithme-"+(ST.name||"manual")+".png";
+  a.href=u;document.body.appendChild(a);a.click();document.body.removeChild(a);
+}
+
+function dlStamp(){
+  const cv=document.getElementById("dlCanvas");
+  drawStampCanvas(cv,ST.ans,ST.name);
+  const u=cv.toDataURL("image/png");
+  const a=document.createElement("a");
+  a.download="workwithme-stamp-"+(ST.name||"manual")+".png";
+  a.href=u;document.body.appendChild(a);a.click();document.body.removeChild(a);
+}
+
+// ====== STATE ======
+let ST={stage:"intro",step:0,ans:{},name:""};
+const app=document.getElementById("app");
+function tr(fn){app.classList.add("fade");setTimeout(()=>{fn();app.classList.remove("fade");render()},280)}
+
+function render(){
+  if(ST.stage==="intro"){
+    app.innerHTML=`
+      <div class="ml">GENERATE YOUR</div>
+      <h1>Work With Me</h1>
+      <div class="st">MANUAL</div>
+      <p class="ds">Eight questions. Your collaboration operating system.</p>
+      <p class="sd">Everything someone needs to work with you well — in one stamp.</p>
+      <button class="bp" onclick="tr(()=>{ST.stage='quiz';ST.step=0})">BEGIN</button>
+      <div class="di">${DIMS.map(d=>`<div><span>${d.icon}</span><small>${d.full.toUpperCase()}</small></div>`).join("")}</div>`;
+    return;
+  }
+
+  if(ST.stage==="quiz"){
+    const dim=DIMS[ST.step];
+    const isM=dim.multi;
+    const picks=isM?(ST.ans[dim.id]||[]):null;
+    const prog=DIMS.map((d,i)=>{
+      let bg="rgba(255,255,255,.05)";
+      if(i<ST.step){if(d.multi){const p=ST.ans[d.id]||[];const o=d.opts.find(x=>x.v===p[0]);bg=o?o.color:"#fff";}
+        else{const o=d.opts.find(x=>x.v===ST.ans[d.id]);bg=o?o.color:"#fff";}}
+      else if(i===ST.step) bg="rgba(255,255,255,.2)";
+      return `<div style="background:${bg}"></div>`;
+    }).join("");
+
+    const opts=dim.opts.map(opt=>{
+      const sel=isM?(picks&&picks.includes(opt.v)):(ST.ans[dim.id]===opt.v);
+      return `<div class="oc ${sel?"sel":""}"
+             style="border-color:${sel?opt.color:"rgba(255,255,255,.06)"};background:${sel?opt.color+"12":"transparent"}"
+             onclick="${isM?`toggleM('${dim.id}','${opt.v}',${dim.maxPick})`:`selS('${dim.id}','${opt.v}')`}">
+          <div class="ab" style="background:${opt.color}"></div>
+          <div class="oe">${opt.emoji}</div>
+          <div class="ob">
+            <div class="ot" style="color:${sel?opt.color:"#e0e0e0"}">${opt.label}</div>
+            <div class="os">${opt.sub}</div>
+          </div>
+          <div class="ck" style="background:${opt.color}">\u2713</div>
+        </div>`;
+    }).join("");
+
+    const canGo=isM&&picks&&picks.length===dim.maxPick;
+    app.innerHTML=`
+      <div class="prog">${prog}</div>
+      <div class="sl">${dim.icon} ${dim.full.toUpperCase()} \u2014 ${ST.step+1}/8</div>
+      <h2 style="text-align:left">${dim.q}</h2>
+      ${isM?`<div class="mh"><strong>Pick ${dim.maxPick}</strong> \u2014 your combination is what makes it unique${picks&&picks.length>0?" \u2014 "+picks.length+"/"+dim.maxPick+" selected":""}</div>`:""}
+      <div class="opts">${opts}</div>
+      ${isM?`<div style="text-align:center;margin-top:16px"><button class="nb ${canGo?"rdy":""}" onclick="${canGo?"adv()":"void(0)"}" ${canGo?"":"disabled"} style="${canGo?"":"opacity:.3;cursor:default"}">NEXT \u2192</button></div>`:""}
+      ${ST.step>0?`<div style="text-align:left"><button class="bb" onclick="tr(()=>{ST.step--})">\u2190 BACK</button></div>`:""}`;
+    return;
+  }
+
+  if(ST.stage==="name"){
+    app.innerHTML=`
+      <div class="ml">ONE LAST THING</div>
+      <h2>Whose manual is this?</h2>
+      <p style="color:rgba(255,255,255,.3);margin-bottom:28px;font-size:13px;font-style:italic">The name your team sees on the stamp.</p>
+      <input class="ni" type="text" placeholder="Your name" maxlength="22" value="${ST.name}" oninput="ST.name=this.value" onkeydown="if(event.key==='Enter')tr(()=>{ST.stage='result'})" autofocus>
+      <br>
+      <button class="bp" onclick="tr(()=>{ST.stage='result'})">REVEAL MY MANUAL</button>`;
+    setTimeout(()=>{const inp=app.querySelector(".ni");if(inp)inp.focus()},50);
+    return;
+  }
+
+  if(ST.stage==="result"){
+    const dn=(ST.name||"Your Name").toUpperCase();
+    app.innerHTML=`
+      <div class="flip-hint">tap any hexagon to flip it</div>
+      <div class="stamp-circle">
+        <svg class="stamp-ring" viewBox="0 0 480 480">
+          <!-- Double ring -->
+          <circle cx="240" cy="240" r="234" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="2.5"/>
+          <circle cx="240" cy="240" r="228" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1.5"/>
+          <!-- Name curved top -->
+          <defs>
+            <path id="topArc" d="M 240 240 m -200,0 a 200,200 0 1,1 400,0" fill="none"/>
+            <path id="botArc" d="M 40,240 a 200,200 0 0,0 400,0" fill="none"/>
+          </defs>
+          <text fill="#fff" font-family="Poppins,sans-serif" font-weight="700" font-size="${dn.length>14?13:dn.length>10?16:19}" letter-spacing="3">
+            <textPath href="#topArc" startOffset="50%" text-anchor="middle">${dn}</textPath>
+          </text>
+          <text fill="rgba(255,255,255,.14)" font-family="Poppins,sans-serif" font-weight="700" font-size="9.5" letter-spacing="5">
+            <textPath href="#botArc" startOffset="50%" text-anchor="middle">WORK WITH ME</textPath>
+          </text>
+        </svg>
+        ${buildHive(ST.ans,ST.name)}
+      </div>
+      <div class="acts">
+        <button class="bp" style="padding:12px 28px;font-size:11px" onclick="dlStamp()">STAMP PNG</button>
+        <button class="bp" style="padding:12px 28px;font-size:11px" onclick="dlCombined()">STAMP + CARD</button>
+        <button class="bs" onclick="tr(()=>{ST.stage='intro';ST.step=0;ST.ans={};ST.name=''})">RETAKE</button>
+      </div>`;
+  }
+}
+
+function selS(id,v){ST.ans[id]=v;render();setTimeout(()=>{if(ST.step<DIMS.length-1)tr(()=>{ST.step++});else tr(()=>{ST.stage="name"})},350)}
+function toggleM(id,v,mx){if(!ST.ans[id])ST.ans[id]=[];const a=ST.ans[id];const x=a.indexOf(v);if(x>-1)a.splice(x,1);else{if(a.length>=mx)a.shift();a.push(v)}render()}
+function adv(){if(ST.step<DIMS.length-1)tr(()=>{ST.step++});else tr(()=>{ST.stage="name"})}
+
+render();
+</script>
+</body>
+</html>
